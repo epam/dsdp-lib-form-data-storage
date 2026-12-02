@@ -24,8 +24,8 @@ Config fields:
 #### Example
 ```java
 @Bean
-public StorageServiceFactory storageServiceFactory(ObjectMapper objectMapper) {
-  return new StorageServiceFactory(objectMapper);
+public StorageServiceFactory storageServiceFactory(JsonMapper jsonMapper) {
+  return new StorageServiceFactory(jsonMapper);
 }
 
 @Bean
